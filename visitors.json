@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-02T07:59:48.537Z",
-  "totalVisitors": 28,
+  "updated": "2026-12-03T10:06:40.491Z",
+  "totalVisitors": 34,
   "countries": [
     {
       "code": "hk",
       "name": "Hong Kong",
-      "visitors": 13
-    },
-    {
-      "code": "ae",
-      "name": "United Arab Emirates",
-      "visitors": 5
+      "visitors": 15
     },
     {
       "code": "us",
       "name": "United States",
+      "visitors": 6
+    },
+    {
+      "code": "ae",
+      "name": "United Arab Emirates",
       "visitors": 5
     },
     {
@@ -23,9 +23,19 @@
       "visitors": 3
     },
     {
+      "code": "jp",
+      "name": "Japan",
+      "visitors": 2
+    },
+    {
       "code": "tw",
       "name": "Taiwan, China",
       "visitors": 2
+    },
+    {
+      "code": "gb",
+      "name": "United Kingdom",
+      "visitors": 1
     }
   ]
 }
