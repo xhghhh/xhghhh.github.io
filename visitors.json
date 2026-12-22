@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22T11:56:18.798Z",
-  "totalVisitors": 60,
+  "updated": "2026-12-22T18:49:38.531Z",
+  "totalVisitors": 61,
   "countries": [
     {
       "code": "hk",
       "name": "Hong Kong",
-      "visitors": 24
+      "visitors": 25
     },
     {
       "code": "cn",
